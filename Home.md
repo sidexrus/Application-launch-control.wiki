@@ -7,3 +7,5 @@
 4. Генерация JSON файла с "хорошей" последовательностью приложений и дополнительными параметрами
 # Use-Case
 ![](https://i.ibb.co/VpwRmsT/use-case-1.png)
+# Component Interaction Diagram
+![](https://i.ibb.co/4RhhcKc/components.png)
